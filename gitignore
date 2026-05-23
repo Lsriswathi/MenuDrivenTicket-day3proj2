@@ -1,0 +1,40 @@
+# Maven target folder
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# NetBeans
+nbproject/private/
+build/
+dist/
+
+# Mac system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+
+# Log files
+*.log
+
+# Compiled class files
+*.class
+
+# Java package files
+*.jar
+*.war
+*.ear
+
+# Temporary files
+*.tmp
+*.swp
